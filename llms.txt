@@ -26,6 +26,7 @@
 Planos mensais por faixa de telas (até 10, até 50 e até 200 telas): Notícias (conteúdo automático) e Completo (tudo, inclusive anúncios, tabelas e cardápios). Teste grátis de 7 dias. Contratação e valores pelo WhatsApp do site.
 
 ## Artigos (blog e guia)
+- [Contrato de mídia indoor: o que não pode faltar](https://rsscreen.com.br/blog/contrato-de-midia-indoor-o-que-nao-pode-faltar/): As cláusulas essenciais do contrato de mídia indoor com o estabelecimento e com o anunciante: equipamento, energia, conteúdo, pagamento, falhas e encerramento. Com gerador de modelo grátis.
 - [Como conseguir os primeiros anunciantes de mídia indoor](https://rsscreen.com.br/blog/como-conseguir-os-primeiros-anunciantes/): Passo a passo para conseguir os primeiros anunciantes da sua TV de mídia indoor: quem procurar, o que mostrar, como fazer a oferta de lançamento e como não perder o cliente no segundo mês.
 - [Como abordar o dono do estabelecimento para instalar a TV](https://rsscreen.com.br/blog/como-abordar-o-dono-do-estabelecimento/): Roteiro para convencer o dono do comércio a receber a TV de mídia indoor: o que dizer, o que oferecer, como responder às objeções e o que combinar por escrito.
 - [Onde instalar a primeira TV de mídia indoor](https://rsscreen.com.br/blog/onde-instalar-a-primeira-tv-de-midia-indoor/): Como escolher o melhor estabelecimento para a primeira TV de mídia indoor: movimento, tempo de espera, visibilidade, perfil do público e uma nota de 0 a 100 para comparar pontos.
@@ -97,7 +98,6 @@ Planos mensais por faixa de telas (até 10, até 50 e até 200 telas): Notícias
 
 ## Calendário comercial mês a mês
 - [Calendário comercial mês a mês](https://rsscreen.com.br/calendario-comercial/): Datas comemorativas dos próximos 12 meses para o comércio, com ideias de promoção e mensagens prontas para a TV e a mídia indoor.
-- [Datas comemorativas de novembro de 2026](https://rsscreen.com.br/calendario-comercial/novembro/)
 - [Datas comemorativas de dezembro de 2026](https://rsscreen.com.br/calendario-comercial/dezembro/)
 - [Datas comemorativas de janeiro de 2027](https://rsscreen.com.br/calendario-comercial/janeiro/)
 - [Datas comemorativas de fevereiro de 2027](https://rsscreen.com.br/calendario-comercial/fevereiro/)
@@ -109,6 +109,7 @@ Planos mensais por faixa de telas (até 10, até 50 e até 200 telas): Notícias
 - [Datas comemorativas de agosto de 2027](https://rsscreen.com.br/calendario-comercial/agosto/)
 - [Datas comemorativas de setembro de 2027](https://rsscreen.com.br/calendario-comercial/setembro/)
 - [Datas comemorativas de outubro de 2027](https://rsscreen.com.br/calendario-comercial/outubro/)
+- [Datas comemorativas de novembro de 2027](https://rsscreen.com.br/calendario-comercial/novembro/)
 
 ## Contato
 - Site: https://rsscreen.com.br/

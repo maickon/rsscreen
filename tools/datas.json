@@ -1,12 +1,12 @@
 {
  "blog": {
-  "atualizado": "2026-11-26",
-  "hash": "21cba4e1f5662440",
+  "atualizado": "2026-12-02",
+  "hash": "92cadf48f7043371",
   "publicado": "2026-11-16"
  },
  "blog/comecar": {
-  "atualizado": "2026-11-26",
-  "hash": "f2e1d745212c4c4b",
+  "atualizado": "2026-12-02",
+  "hash": "2a6cfd12a83207c3",
   "publicado": "2026-11-16"
  },
  "blog/como-abordar-o-dono-do-estabelecimento": {
@@ -20,13 +20,18 @@
   "publicado": "2026-11-26"
  },
  "blog/conteudo": {
-  "atualizado": "2026-11-26",
-  "hash": "acf1cb5cc16cacf1",
+  "atualizado": "2026-12-02",
+  "hash": "5417106c9e0537e7",
   "publicado": "2026-11-16"
  },
+ "blog/contrato-de-midia-indoor-o-que-nao-pode-faltar": {
+  "atualizado": "2026-12-02",
+  "hash": "ea76c2bf649a37dd",
+  "publicado": "2026-12-01"
+ },
  "blog/equipamentos": {
-  "atualizado": "2026-11-26",
-  "hash": "8ead5ac24d9def05",
+  "atualizado": "2026-12-02",
+  "hash": "a733c5b965f9c5dc",
   "publicado": "2026-11-16"
  },
  "blog/onde-instalar-a-primeira-tv-de-midia-indoor": {
@@ -35,13 +40,13 @@
   "publicado": "2026-11-19"
  },
  "blog/pontos": {
-  "atualizado": "2026-11-26",
-  "hash": "8fb5d813bee5c254",
+  "atualizado": "2026-12-02",
+  "hash": "8bc03584dfe98365",
   "publicado": "2026-11-16"
  },
  "blog/precos": {
-  "atualizado": "2026-11-26",
-  "hash": "3aa5285b352dedcb",
+  "atualizado": "2026-12-02",
+  "hash": "354b10088b2580d4",
   "publicado": "2026-11-16"
  },
  "blog/quanto-investir-para-comecar-na-midia-indoor": {
@@ -50,8 +55,8 @@
   "publicado": "2026-11-17"
  },
  "calendario-comercial": {
-  "atualizado": "2026-11-16",
-  "hash": "6eb8ba6a79912bf7",
+  "atualizado": "2026-12-02",
+  "hash": "a7183fb00ff92570",
   "publicado": "2026-11-16"
  },
  "calendario-comercial/abril": {
@@ -100,8 +105,8 @@
   "publicado": "2026-11-16"
  },
  "calendario-comercial/novembro": {
-  "atualizado": "2026-11-16",
-  "hash": "bc317c1047a937fd",
+  "atualizado": "2026-12-02",
+  "hash": "6dd86c53a53ac42a",
   "publicado": "2026-11-16"
  },
  "calendario-comercial/outubro": {
