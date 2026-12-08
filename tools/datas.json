@@ -1,12 +1,12 @@
 {
  "blog": {
-  "atualizado": "2026-12-03",
-  "hash": "eed3f7fadcc52b2e",
+  "atualizado": "2026-12-08",
+  "hash": "59fe6c3e9929d604",
   "publicado": "2026-11-16"
  },
  "blog/comecar": {
-  "atualizado": "2026-12-03",
-  "hash": "32e14881e13573cf",
+  "atualizado": "2026-12-08",
+  "hash": "de2efa6d51dad30c",
   "publicado": "2026-11-16"
  },
  "blog/como-abordar-o-dono-do-estabelecimento": {
@@ -20,8 +20,8 @@
   "publicado": "2026-11-26"
  },
  "blog/conteudo": {
-  "atualizado": "2026-12-03",
-  "hash": "0ad0e265b9429e33",
+  "atualizado": "2026-12-08",
+  "hash": "7f4a73e08dfb5fd9",
   "publicado": "2026-11-16"
  },
  "blog/contrato-de-midia-indoor-o-que-nao-pode-faltar": {
@@ -30,9 +30,14 @@
   "publicado": "2026-12-01"
  },
  "blog/equipamentos": {
-  "atualizado": "2026-12-03",
-  "hash": "ec459a93367495f5",
+  "atualizado": "2026-12-08",
+  "hash": "7f303415d93d2e0d",
   "publicado": "2026-11-16"
+ },
+ "blog/midia-indoor-vale-a-pena": {
+  "atualizado": "2026-12-08",
+  "hash": "e4cf16616095d9ed",
+  "publicado": "2026-12-08"
  },
  "blog/onde-instalar-a-primeira-tv-de-midia-indoor": {
   "atualizado": "2026-11-19",
@@ -40,13 +45,13 @@
   "publicado": "2026-11-19"
  },
  "blog/pontos": {
-  "atualizado": "2026-12-03",
-  "hash": "7460f2533ff70184",
+  "atualizado": "2026-12-08",
+  "hash": "856dcb2337d40d5d",
   "publicado": "2026-11-16"
  },
  "blog/precos": {
-  "atualizado": "2026-12-03",
-  "hash": "c5bf9db5a7dadba7",
+  "atualizado": "2026-12-08",
+  "hash": "53a1ae0b534d7537",
   "publicado": "2026-11-16"
  },
  "blog/quantas-vezes-o-anuncio-aparece-na-tv": {
