@@ -165,7 +165,7 @@
  },
  {
   "url": "/calendario-comercial/",
-  "atualizado": "2026-12-02"
+  "atualizado": "2027-01-01"
  },
  {
   "url": "/modelos/tabela-de-precos-para-acougue/",
@@ -296,10 +296,6 @@
   "atualizado": "2026-11-16"
  },
  {
-  "url": "/calendario-comercial/dezembro/",
-  "atualizado": "2026-11-16"
- },
- {
   "url": "/calendario-comercial/janeiro/",
   "atualizado": "2026-11-16"
  },
@@ -342,6 +338,10 @@
  {
   "url": "/calendario-comercial/novembro/",
   "atualizado": "2026-12-02"
+ },
+ {
+  "url": "/calendario-comercial/dezembro/",
+  "atualizado": "2027-01-01"
  },
  {
   "url": "/blog/",

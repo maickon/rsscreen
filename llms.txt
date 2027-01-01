@@ -105,7 +105,6 @@ Planos mensais por faixa de telas (até 10, até 50 e até 200 telas): Notícias
 
 ## Calendário comercial mês a mês
 - [Calendário comercial mês a mês](https://rsscreen.com.br/calendario-comercial/): Datas comemorativas dos próximos 12 meses para o comércio, com ideias de promoção e mensagens prontas para a TV e a mídia indoor.
-- [Datas comemorativas de dezembro de 2026](https://rsscreen.com.br/calendario-comercial/dezembro/)
 - [Datas comemorativas de janeiro de 2027](https://rsscreen.com.br/calendario-comercial/janeiro/)
 - [Datas comemorativas de fevereiro de 2027](https://rsscreen.com.br/calendario-comercial/fevereiro/)
 - [Datas comemorativas de março de 2027](https://rsscreen.com.br/calendario-comercial/marco/)
@@ -117,6 +116,7 @@ Planos mensais por faixa de telas (até 10, até 50 e até 200 telas): Notícias
 - [Datas comemorativas de setembro de 2027](https://rsscreen.com.br/calendario-comercial/setembro/)
 - [Datas comemorativas de outubro de 2027](https://rsscreen.com.br/calendario-comercial/outubro/)
 - [Datas comemorativas de novembro de 2027](https://rsscreen.com.br/calendario-comercial/novembro/)
+- [Datas comemorativas de dezembro de 2027](https://rsscreen.com.br/calendario-comercial/dezembro/)
 
 ## Contato
 - Site: https://rsscreen.com.br/
